@@ -24,7 +24,7 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "convex": "^1.51.0",
-    "convex-test": "^0.0.73",
+    "convex-test": "^0.0.76",
     "typescript": "^5.6.0",
     "vitest": "^5.1.1"
   },
