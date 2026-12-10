@@ -1,0 +1,32 @@
+{
+  "name": "@manteq/convex",
+  "version": "0.1.0",
+  "description": "Convex component for Manteq billing: reactive subscription and entitlement state fed by verified webhooks.",
+  "license": "MIT",
+  "homepage": "https://manteq.wareed.io/docs/integrations/convex",
+  "type": "module",
+  "exports": {
+    ".": { "types": "./dist/client/index.d.ts", "import": "./dist/client/index.js" },
+    "./convex.config": { "types": "./dist/component/convex.config.d.ts", "import": "./dist/component/convex.config.js" }
+  },
+  "files": ["dist", "src", "LICENSE", "NOTICE", "README.md", "CHANGELOG.md"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@manteq/sdk": "^0.6.0"
+  },
+  "peerDependencies": {
+    "convex": "^1.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "convex": "^1.51.0",
+    "convex-test": "^0.0.73",
+    "typescript": "^5.6.0",
+    "vitest": "^5.1.1"
+  },
+  "publishConfig": { "access": "public" }
+}
